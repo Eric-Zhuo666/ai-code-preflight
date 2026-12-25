@@ -1,0 +1,14 @@
+{
+  "schema": "acd-preflight/1",
+  "os": "windows",
+  "arch": "x64",
+  "tools": {
+    "powershell": "yes",
+    "winget": "yes",
+    "git": "yes",
+    "node": "unknown",
+    "npm": "unknown",
+    "codex": "yes",
+    "claude": "no"
+  }
+}
